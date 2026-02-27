@@ -1,0 +1,8 @@
+# python
+.venv
+
+# webstorm
+.idea
+
+.DS_Store
+.torch_cache
